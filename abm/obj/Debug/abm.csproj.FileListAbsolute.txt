@@ -1,0 +1,10 @@
+C:\Users\Equipo\source\repos\Practica_parcial\abm\bin\Debug\abm.exe.config
+C:\Users\Equipo\source\repos\Practica_parcial\abm\bin\Debug\abm.exe
+C:\Users\Equipo\source\repos\Practica_parcial\abm\bin\Debug\abm.pdb
+C:\Users\Equipo\source\repos\Practica_parcial\abm\obj\Debug\abm.csproj.AssemblyReference.cache
+C:\Users\Equipo\source\repos\Practica_parcial\abm\obj\Debug\abm.Form1.resources
+C:\Users\Equipo\source\repos\Practica_parcial\abm\obj\Debug\abm.Properties.Resources.resources
+C:\Users\Equipo\source\repos\Practica_parcial\abm\obj\Debug\abm.csproj.GenerateResource.cache
+C:\Users\Equipo\source\repos\Practica_parcial\abm\obj\Debug\abm.csproj.CoreCompileInputs.cache
+C:\Users\Equipo\source\repos\Practica_parcial\abm\obj\Debug\abm.exe
+C:\Users\Equipo\source\repos\Practica_parcial\abm\obj\Debug\abm.pdb

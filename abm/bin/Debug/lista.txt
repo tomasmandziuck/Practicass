@@ -1,0 +1,8 @@
+aa116, tom, arte,ber,15000,7/7/2025
+aa276, tom, arte,der,15000,7/7/2025
+aa336, tom, arte,der,15000,7/7/2025
+aa696, tom, arte,der,15000,7/7/2025
+aa096, tom, arte,ter,15000,7/7/2025
+aa286, tom, arte,ter,15000,7/7/2025
+aa695, tom, arte,ter,15000,7/7/2025
+aa895, tom, arte,ter,15000,7/7/2025
